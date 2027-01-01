@@ -16,6 +16,13 @@ One publishing imprint. Two publishing identities. An ISBN-linked public catalog
 - [Bibliographic and research references](citations/README.md)
 - [Catalog explorer and machine-readable records](applications/README.md)
 
+## Problem-first diagnostic briefs
+
+- [Why do improving KPIs produce worse customer outcomes?](concepts/diagnostics/why-kpis-improve-while-customer-outcomes-worsen.md)
+- [How to reconcile first-call resolution before paying a performance bonus](concepts/diagnostics/reconcile-first-call-resolution-before-paying-a-bonus.md)
+
+These fictional decision-integrity exercises demonstrate evidence reconciliation before executive authorization; they do not report actual engagements or guaranteed savings.
+
 ## Selected publications
 
 | Publication | ISBN |
